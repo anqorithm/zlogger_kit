@@ -12,11 +12,11 @@ pytz = "^2024.2"
 structlog = "^25.1.0"
 pydantic = "^2.10.6"
 uvicorn = "^0.34.0"
-fastapi = ">=0.109.0,<0.115.8"
+fastapi = ">=0.109.0,<1.0"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.4"
-black = "^24.10.0"
+pytest = "^9.0.3"
+black = "^26.10.1"
 isort = "^5.13.2"
 mypy = "^1.14.1"
 
